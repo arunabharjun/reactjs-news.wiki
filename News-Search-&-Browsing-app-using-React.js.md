@@ -1,4 +1,3 @@
-# News Search & Browsing app using React.js
 ![](https://raw.githubusercontent.com/arunabharjun/reactjs-news/master/screens/ScreenShot.png)
 
 A news searching and browsing app developed using React.js. It is using the newsapi.org APIs to retrieve news articles. This a complete app with features like top 10 headlines, searching news, theming (dark/light), custom 404 error page, responsive design, and much more. It also has tests written to make sure the app doesn't break on changing some code. It's a complete industry-standard React.js app.
